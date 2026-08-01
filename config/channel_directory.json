@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-08-01T09:40:48.928405",
+  "platforms": {
+    "discord": [
+      {
+        "id": "1517172270899003395",
+        "name": "general",
+        "guild": "Hermes Playground",
+        "type": "channel"
+      },
+      {
+        "id": "1529190380673695855:1529190380673695855",
+        "name": "Hermes Playground / #general / Hi / topic 1529190380673695855",
+        "type": "thread",
+        "thread_id": "1529190380673695855"
+      },
+      {
+        "id": "1528373880274554980:1528373880274554980",
+        "name": "Hermes Playground / #general / Hi / topic 1528373880274554980",
+        "type": "thread",
+        "thread_id": "1528373880274554980"
+      },
+      {
+        "id": "1527798415944056852:1527798415944056852",
+        "name": "Hermes Playground / #general / hello / topic 1527798415944056852",
+        "type": "thread",
+        "thread_id": "1527798415944056852"
+      },
+      {
+        "id": "1527785152355237918:1527785152355237918",
+        "name": "Hermes Playground / #general / hello / topic 1527785152355237918",
+        "type": "thread",
+        "thread_id": "1527785152355237918"
+      }
+    ]
+  }
+}
